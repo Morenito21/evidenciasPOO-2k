@@ -1,0 +1,25 @@
+public class equipo_2_2 {
+    // Atributos
+    String nombre;
+    int edad;
+
+    // Constructor
+    public Persona(String nombre, int edad) {
+        this.nombre = nombre;
+        this.edad = edad;
+    }
+
+    // Método para mostrar la información
+    public void mostrarInfo() {
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Edad: " + edad);
+    }
+
+    public static void main(String[] args) {
+        // Crear objeto usando el constructor
+        Persona persona1 = new Persona("Carlos", 17);
+
+        // Mostrar la información con el método
+        persona1.mostrarInfo();
+    }
+}
